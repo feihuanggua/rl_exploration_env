@@ -1,0 +1,27 @@
+# Default environment configuration
+sim_dt: 0.1
+max_steps: 500
+num_agents: 1
+
+# Map
+map_x: 30.0
+map_y: 30.0
+map_z: 3.0
+num_obstacles: 25
+
+# Reward weights
+w_new_area: 100.0
+w_frontier_dist: 0.05
+w_collision: -10.0
+w_time: -0.01
+w_completion: 50.0
+w_vel_smooth: -0.001
+w_yaw_change: -0.001
+
+# Termination
+exploration_threshold: 0.95
+collision_terminates: true
+
+# Observation
+grid_size_xy: 11
+grid_size_z: 5
